@@ -16,4 +16,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | Vimeo | http://developer.vimeo.com/api | No |
 | Social | Instagram | http://instagram.com/developer/ | No |
 | Social | Reddit | http://www.reddit.com/dev/api | No |
+| Social | Goodreads | https://www.goodreads.com/api | No |
+| Social | Uber | https://developer.uber.com/ | No |
 | Other | Family Search | https://familysearch.org/developers/docs/guides | No |
