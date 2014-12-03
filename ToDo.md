@@ -11,7 +11,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | National Crime Victimization Survey Data | http://www.bjs.gov/developer/ncvs/developers.cfm| No |
 | Health | U.S. Health Indicators | http://healthindicators.gov/Developers/ | No |
 | Health | Open FDA | http://open.fda.gov/ | [Really rough outline](https://github.com/leeper/openfda) |
-| Machine Learning | TheySay Affect API | http://docs.theysay.apiary.io/ | No |
+| Machine Learning | TheySay Affect API | http://docs.theysay.apiary.io/ | [TheySay Provided some code](https://github.com/theysay/affectr-r) |
 | Media | Slideshare | http://www.slideshare.net/developers | No |
 | Social | Vimeo | http://developer.vimeo.com/api | No |
 | Social | Instagram | http://instagram.com/developer/ | No |
