@@ -4,6 +4,8 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | -------- | ------- | ------------- | -------------------------- |
 | Crowdsourcing | Crowdflower | http://success.crowdflower.com/customer/portal/articles/1288323 | No |
 | Crowdsourcing | Gigwalk | http://gigwalk.com/developers | No |
+| Google | Google Drive | https://developers.google.com/drive/web/ | No |
+| Google | Google Spreadsheets | https://developers.google.com/google-apps/spreadsheets/ | No |
 | Google | Google Calendar | https://developers.google.com/google-apps/calendar/ | No |
 | Google | Freebase | https://developers.google.com/freebase/index | No |
 | Government | Dutch Parliamentary Data | http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal | No |
