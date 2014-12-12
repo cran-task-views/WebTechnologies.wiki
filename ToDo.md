@@ -20,4 +20,5 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | Reddit | http://www.reddit.com/dev/api | No |
 | Social | Goodreads | https://www.goodreads.com/api | No |
 | Social | Uber | https://developer.uber.com/ | No |
+| Sports | xmlsoccer.com | http://www.xmlsoccer.com/ | No |
 | Other | Family Search | https://familysearch.org/developers/docs/guides | No |
