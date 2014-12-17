@@ -9,8 +9,12 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Google | Google Calendar | https://developers.google.com/google-apps/calendar/ | No |
 | Google | Freebase | https://developers.google.com/freebase/index | No |
 | Government | Dutch Parliamentary Data | http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal | No |
+| Government | U.S. Energy Information Administration | http://www.eia.gov/beta/api/index.cfm | No |
+| Government | OECD | http://stats.oecd.org/OpenDataAPI/OData.html | No |
 | Government | U.S. Department of Labor | http://developer.dol.gov/ | No |
-| Government | National Crime Victimization Survey Data | http://www.bjs.gov/developer/ncvs/developers.cfm| No |
+| Government | U.S. National Crime Victimization Survey Data | http://www.bjs.gov/developer/ncvs/developers.cfm| No |
+| Government | U.S. Home Mortgage Disclosure Act data | http://cfpb.github.io/api/hmda/ | No |
+| Government | U.S. Consumer Financial Protection Bureau data | http://www.consumerfinance.gov/complaintdatabase/technical-documentation/ | No |
 | Health | U.S. Health Indicators | http://healthindicators.gov/Developers/ | No |
 | Health | Open FDA | http://open.fda.gov/ | [Really rough outline](https://github.com/leeper/openfda) |
 | Machine Learning | TheySay Affect API | http://docs.theysay.apiary.io/ | [TheySay Provided some code](https://github.com/theysay/affectr-r) |
@@ -21,4 +25,8 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | Goodreads | https://www.goodreads.com/api | No |
 | Social | Uber | https://developer.uber.com/ | No |
 | Sports | xmlsoccer.com | http://www.xmlsoccer.com/ | No |
+| E-commerce | Delivery.com | http://developers.delivery.com/overview/ | No |
+| E-commerce | Ordrx.com | https://hackfood.ordr.in/docs | No |
 | Other | Family Search | https://familysearch.org/developers/docs/guides | No |
+| API Protocol | Microsoft OpenData API Protocol | http://www.odata.org/docs/ | No |
+| API Protocol | SWORD Protocol | http://swordapp.github.io/SWORDv2-Profile/SWORDProfile.html | No |
