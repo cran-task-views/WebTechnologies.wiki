@@ -15,6 +15,12 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | U.S. National Crime Victimization Survey Data | http://www.bjs.gov/developer/ncvs/developers.cfm| No |
 | Government | U.S. Home Mortgage Disclosure Act data | http://cfpb.github.io/api/hmda/ | No |
 | Government | U.S. Consumer Financial Protection Bureau data | http://www.consumerfinance.gov/complaintdatabase/technical-documentation/ | No |
+| Government | Data.gov | http://www.data.gov/developers/apis | No |
+| Government | OpenSpending API | http://www.programmableweb.com/api/openspending | No |
+| Government | Google Civic Information API | https://developers.google.com/civic-information/ | No |
+| Government | U.S. Census Bureau API | http://www.census.gov/developers/  | No |
+| Government | Open civic data | http://docs.opencivicdata.org/en/latest/api/index.html | No |
+| Government | publicstuff.com | http://www.publicstuff.com/developers/api | No |
 | Health | U.S. Health Indicators | http://healthindicators.gov/Developers/ | No |
 | Health | Open FDA | http://open.fda.gov/ | [Really rough outline](https://github.com/leeper/openfda) |
 | Machine Learning | TheySay Affect API | http://docs.theysay.apiary.io/ | [TheySay Provided some code](https://github.com/theysay/affectr-r) |
