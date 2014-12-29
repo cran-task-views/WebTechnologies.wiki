@@ -6,9 +6,10 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Crowdsourcing | Crowdflower | http://success.crowdflower.com/customer/portal/articles/1288323 | No |
 | Crowdsourcing | Gigwalk | http://gigwalk.com/developers | No |
 | Google | Google Drive | https://developers.google.com/drive/web/ | No |
-| Google | Google Spreadsheets | https://developers.google.com/google-apps/spreadsheets/ | No |
+| Google | Google Spreadsheets | https://developers.google.com/google-apps/spreadsheets/ | https://github.com/jennybc/gspreadr |
 | Google | Google Calendar | https://developers.google.com/google-apps/calendar/ | No |
 | Google | Freebase | https://developers.google.com/freebase/index | No |
+| Google | Cloud Print | https://developers.google.com/cloud-print/docs/appInterfaces | No |
 | Government | Dutch Parliamentary Data | http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal | No |
 | Government | U.S. Energy Information Administration | http://www.eia.gov/beta/api/index.cfm | No |
 | Government | OECD | http://stats.oecd.org/OpenDataAPI/OData.html | No |
