@@ -25,6 +25,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | [publicstuff.com](http://www.publicstuff.com/developers/api) | No |
 | Health | [U.S. Health Indicators](http://healthindicators.gov/Developers/) | No |
 | Health | [Open FDA](http://open.fda.gov/) | [Really rough outline](https://github.com/leeper/openfda) |
+| Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
 | Social | [Vimeo](http://developer.vimeo.com/api) | No |
