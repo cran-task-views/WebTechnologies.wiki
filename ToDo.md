@@ -25,6 +25,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | [Open civic data](http://docs.opencivicdata.org/en/latest/api/index.html) | No |
 | Government | [publicstuff.com](http://www.publicstuff.com/developers/api) | No |
 | Government | [FTP source for Current Population Survey](http://thedataweb.rm.census.gov/ftp/cps_ftp.html) | No |
+| Government | [Social Media Registry API](http://www.usa.gov/About/developer-resources/social-media-registry.shtml) | No |
 | Health | [U.S. Health Indicators](http://healthindicators.gov/Developers/) | No |
 | Health | [Open FDA](http://open.fda.gov/) | [Really rough outline](https://github.com/leeper/openfda) |
 | Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
@@ -35,6 +36,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Reddit](http://www.reddit.com/dev/api) | No |
 | Social | [Goodreads](https://www.goodreads.com/api) | No |
 | Social | [Uber](https://developer.uber.com/) | No |
+| Social | [bitly](http://dev.bitly.com/) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
