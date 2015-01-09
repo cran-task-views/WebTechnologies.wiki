@@ -5,7 +5,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Web Analytics | [Alexa Web Information](http://docs.aws.amazon.com/AlexaWebInfoService/latest/) | No |
 | Crowdsourcing | [Crowdflower](http://success.crowdflower.com/customer/portal/articles/1288323) | No |
 | Crowdsourcing | [Gigwalk](http://gigwalk.com/developers) | No |
-| Amazon | [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/CW_Support_For_AWS.html) | No |
+| Amazon | [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/CW_Support_For_AWS.html) | [Coming soon here](https://github.com/cloudyr/aws.cloudwatch) |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | No |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
