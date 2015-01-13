@@ -37,6 +37,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Goodreads](https://www.goodreads.com/api) | No |
 | Social | [Uber](https://developer.uber.com/) | No |
 | Social | [bitly](http://dev.bitly.com/) | No |
+| Social | [Panoramio](http://www.panoramio.com/api/data/api.html) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
