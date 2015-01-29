@@ -6,6 +6,9 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Crowdsourcing | [Crowdflower](http://success.crowdflower.com/customer/portal/articles/1288323) | No |
 | Crowdsourcing | [Gigwalk](http://gigwalk.com/developers) | No |
 | Amazon | [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/DeveloperGuide/CW_Support_For_AWS.html) | [Coming soon here](https://github.com/cloudyr/aws.cloudwatch) |
+| Books | [LibraryThing](https://www.librarything.com/services/) | No |
+| Books | [Goodreads](https://www.goodreads.com/api) | No |
+| Books | [Project Gutenberg](http://www.gutenberg.org/wiki/Gutenberg:Information_About_Robot_Access_to_our_Pages) | No |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | No |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
