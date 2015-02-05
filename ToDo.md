@@ -34,7 +34,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
-| Social | [StackExchange](https://api.stackexchange.com/docs) | [Archived CRAN package](https://github.com/geoffjentry/RStackExchange) |
+| Social | [StackExchange](https://api.stackexchange.com/docs) | [Archived CRAN package](https://github.com/geoffjentry/RStackExchange), [stackr](https://github.com/dgrtwo/stackr) |
 | Social | [Vimeo](http://developer.vimeo.com/api) | No |
 | Social | [Instagram](http://instagram.com/developer/) | No |
 | Social | [Reddit](http://www.reddit.com/dev/api) | No |
