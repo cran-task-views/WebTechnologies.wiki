@@ -9,6 +9,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Books | [LibraryThing](https://www.librarything.com/services/) | No |
 | Books | [Goodreads](https://www.goodreads.com/api) | No |
 | Books | [Project Gutenberg](http://www.gutenberg.org/wiki/Gutenberg:Information_About_Robot_Access_to_our_Pages) | No |
+| Geolocation | [Geolocation API](http://ip-api.com/docs/home) | No |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | No |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
@@ -34,6 +35,23 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
+| Publishing| [pdf-extract, from CrossRef](http://extracto.labs.crossref.org/) | No |
+| Publishing | [Nature Publishing Group metadata API](http://developers.nature.com/page) | No |
+| Publishing | [Bibsoup API](http://bibserver.org/docs/get-records-out-of-bibserver/) | No |
+| Publishing | [Geekli.st API](http://hackers.geekli.st/) | No |
+| Publishing | [Databib](http://databib.org/index.php) | No |
+| Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | No |
+| Publishing | [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html) | No |
+| Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
+| Publishing | [Europe PubMed Central](http://europepmc.org/) | No |
+| Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | No |
+| Science |  [Opentree of Life API](http://opentree.wikispaces.com/) | No |
+| Science | [Phylopic API](http://phylopic.org/api) | No |
+| Science | [Pangaea API](http://wiki.pangaea.de/wiki/OAI-PMH) | No |
+| Science | [ZooBank API](http://zoobank.org/Api) | No |
+| Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) |  No |
+| Science | MarLIN [BIOTIC traits database](http://www.marlin.ac.uk/biotic/) & [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php) | No |
+| Science | [Atlas of Living Australia](http://www.ala.org.au/about-the-atlas/downloadable-tools/web-services/) | No |
 | Social | [StackExchange](https://api.stackexchange.com/docs) | [Archived CRAN package](https://github.com/geoffjentry/RStackExchange), [stackr](https://github.com/dgrtwo/stackr) |
 | Social | [Vimeo](http://developer.vimeo.com/api) | No |
 | Social | [Instagram](http://instagram.com/developer/) | No |
@@ -42,10 +60,13 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Uber](https://developer.uber.com/) | No |
 | Social | [bitly](http://dev.bitly.com/) | No |
 | Social | [Panoramio](http://www.panoramio.com/api/data/api.html) | No |
+| Social | [Singly API](https://singly.com/) | No |
+| Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
 | Other | [Family Search](https://familysearch.org/developers/docs/guides) | No |
+| Other | [App.net API](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki) | No |
 | API Protocol | [Microsoft OpenData API Protocol](http://www.odata.org/docs/) | No |
 | API Protocol | [SWORD Protocol](http://swordapp.github.io/SWORDv2-Profile/SWORDProfile.html) | No |
 
