@@ -45,9 +45,8 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
 | Publishing | [Europe PubMed Central](http://europepmc.org/) | No |
 | Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | No |
-| Science |  [Opentree of Life API](http://opentree.wikispaces.com/) | No |
+| Science | [Opentree of Life API](http://opentree.wikispaces.com/) | No |
 | Science | [Phylopic API](http://phylopic.org/api) | No |
-| Science | [Pangaea API](http://wiki.pangaea.de/wiki/OAI-PMH) | No |
 | Science | [ZooBank API](http://zoobank.org/Api) | No |
 | Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) |  No |
 | Science | MarLIN [BIOTIC traits database](http://www.marlin.ac.uk/biotic/) & [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php) | No |
