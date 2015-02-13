@@ -16,7 +16,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Google | [Freebase](https://developers.google.com/freebase/index) | No |
 | Google | [Cloud Print](https://developers.google.com/cloud-print/docs/appInterfaces) | No |
 | Government | [Dutch Parliamentary Data](http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal) | No |
-| Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | No |
 | Government | [OECD](http://stats.oecd.org/OpenDataAPI/OData.html) | No |
 | Government | [U.S. Department of Labor](http://developer.dol.gov/) | No |
 | Government | [U.S. National Crime Victimization Survey Data](http://www.bjs.gov/developer/ncvs/developers.cfm) | No |
@@ -74,3 +73,4 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
 | Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
+| Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
