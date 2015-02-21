@@ -13,7 +13,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Google | [Google Drive](https://developers.google.com/drive/web/) | No |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
-| Google | [Freebase](https://developers.google.com/freebase/index) | No |
 | Google | [Cloud Print](https://developers.google.com/cloud-print/docs/appInterfaces) | No |
 | Government | [Dutch Parliamentary Data](http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal) | No |
 | Government | [OECD](http://stats.oecd.org/OpenDataAPI/OData.html) | No |
