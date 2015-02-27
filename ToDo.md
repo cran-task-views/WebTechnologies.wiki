@@ -48,7 +48,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Science | [ZooBank API](http://zoobank.org/Api) | No |
 | Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) |  No |
 | Science | MarLIN [BIOTIC traits database](http://www.marlin.ac.uk/biotic/) & [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php) | No |
-| Science | [Atlas of Living Australia](http://www.ala.org.au/about-the-atlas/downloadable-tools/web-services/) | No |
+| Science | [Atlas of Living Australia](http://api.ala.org.au/) | No |
 | Social | [StackExchange](https://api.stackexchange.com/docs) | [Archived CRAN package](https://github.com/geoffjentry/RStackExchange), [stackr](https://github.com/dgrtwo/stackr) |
 | Social | [Vimeo](http://developer.vimeo.com/api) | No |
 | Social | [Instagram](http://instagram.com/developer/) | No |
