@@ -29,7 +29,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | [FTP source for Current Population Survey](http://thedataweb.rm.census.gov/ftp/cps_ftp.html) | No |
 | Government | [Social Media Registry API](http://www.usa.gov/About/developer-resources/social-media-registry.shtml) | No |
 | Health | [U.S. Health Indicators](http://healthindicators.gov/Developers/) | No |
-| Health | [Open FDA](http://open.fda.gov/) | [openfda-R](https://github.com/rjpower/openfda-R); [another really rough outline](https://github.com/leeper/openfda) |
 | Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
@@ -71,5 +70,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
-| Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
 | Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
+| Health | [Open FDA](http://open.fda.gov/) | [openfda](https://github.com/ropenhealth/openfda) |
+| Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
+
