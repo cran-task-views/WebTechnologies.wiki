@@ -67,9 +67,9 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
 | Health | [Open FDA](http://open.fda.gov/) | [openfda](https://github.com/ropenhealth/openfda) |
 | Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
-| Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | in [webchecm](https://github.com/ropensci/webchem) |
-| Science | [Opentree of Life API](http://opentree.wikispaces.com/) | [rotl](https://github.com/fmichonneau/rotl) |
-| Science | [Phylopic API](http://phylopic.org/api) | [rphylopic](https://github.com/sckott/rphylopic) |
-| Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) | [rnbn](https://github.com/ropensci/rnbn) |
-| Science | [Atlas of Living Australia](http://api.ala.org.au/) | [ALA4R](https://github.com/AtlasOfLivingAustralia/ALA4R) |
-| Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | [plusser](http://cran.r-project.org/web/packages/plusser) |
+| Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | in webchem [CRAN](http://cran.rstudio.com/web/packages/webchem/) |
+| Science | [Opentree of Life API](http://opentree.wikispaces.com/) | [Github](https://github.com/fmichonneau/rotl) |
+| Science | [Phylopic API](http://phylopic.org/api) | [Github](https://github.com/sckott/rphylopic) |
+| Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) | [CRAN](http://cran.r-project.org/web/packages/rnbn/) |
+| Science | [Atlas of Living Australia](http://api.ala.org.au/) | [Github](https://github.com/AtlasOfLivingAustralia/ALA4R) |
+| Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | [CRAN](http://cran.r-project.org/web/packages/plusser) |
