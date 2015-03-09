@@ -33,21 +33,16 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
 | Publishing| [pdf-extract, from CrossRef](http://extracto.labs.crossref.org/) | No |
-| Publishing | [Nature Publishing Group metadata API](http://developers.nature.com/page) | No |
+| Publishing | [Nature Publishing Group metadata API](http://developers.nature.com/page) | On list to do in [rmetadata](https://github.com/ropensci/rmetadata/issues/5) |
 | Publishing | [Bibsoup API](http://bibserver.org/docs/get-records-out-of-bibserver/) | No |
 | Publishing | [Geekli.st API](http://hackers.geekli.st/) | No |
 | Publishing | [Databib](http://databib.org/index.php) | No |
-| Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | No |
+| Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | No (last I heard this was being killed) |
 | Publishing | [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html) | No |
 | Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
 | Publishing | [Europe PubMed Central](http://europepmc.org/) | No |
-| Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | No |
-| Science | [Opentree of Life API](http://opentree.wikispaces.com/) | No |
-| Science | [Phylopic API](http://phylopic.org/api) | No |
 | Science | [ZooBank API](http://zoobank.org/Api) | No |
-| Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) |  No |
 | Science | MarLIN [BIOTIC traits database](http://www.marlin.ac.uk/biotic/) & [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php) | No |
-| Science | [Atlas of Living Australia](http://api.ala.org.au/) | No |
 | Social | [StackExchange](https://api.stackexchange.com/docs) | [Archived CRAN package](https://github.com/geoffjentry/RStackExchange), [stackr](https://github.com/dgrtwo/stackr) |
 | Social | [Vimeo](http://developer.vimeo.com/api) | No |
 | Social | [Instagram](http://instagram.com/developer/) | No |
@@ -57,7 +52,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [bitly](http://dev.bitly.com/) | No |
 | Social | [Panoramio](http://www.panoramio.com/api/data/api.html) | No |
 | Social | [Singly API](https://singly.com/) | No |
-| Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
@@ -73,4 +67,9 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
 | Health | [Open FDA](http://open.fda.gov/) | [openfda](https://github.com/ropenhealth/openfda) |
 | Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
-
+| Science | [ChemSpider API](http://www.chemspider.com/AboutServices.aspx?) | in [webchecm](https://github.com/ropensci/webchem) |
+| Science | [Opentree of Life API](http://opentree.wikispaces.com/) | [rotl](https://github.com/fmichonneau/rotl) |
+| Science | [Phylopic API](http://phylopic.org/api) | [rphylopic](https://github.com/sckott/rphylopic) |
+| Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) | [rnbn](https://github.com/ropensci/rnbn) |
+| Science | [Atlas of Living Australia](http://api.ala.org.au/) | [ALA4R](https://github.com/AtlasOfLivingAustralia/ALA4R) |
+| Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | [plusser](http://cran.r-project.org/web/packages/plusser) |
