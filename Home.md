@@ -1,1 +1,3 @@
 This is the wiki for the Web Technologies CRAN Task View. At the moment, the only content here is a list of web service APIs that have not yet been built into R client packages. [See the list of web services or contribute to it here](ToDo).
+
+The focus for this todo list is on packages that are not necessarily science related. That is, this list focuses on interacting with web APIs in general in R. If you have a package that you think is of use to scientists, consider posting the idea to [ropensci/wishlist](https://github.com/ropensci/wishlist). 
