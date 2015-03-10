@@ -9,7 +9,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Books | [LibraryThing](https://www.librarything.com/services/) | No |
 | Books | [Goodreads](https://www.goodreads.com/api) | No |
 | Books | [Project Gutenberg](http://www.gutenberg.org/wiki/Gutenberg:Information_About_Robot_Access_to_our_Pages) | No |
-| Geolocation | [Geolocation API](http://ip-api.com/docs/home) | No |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | No |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
@@ -73,3 +72,4 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Science | [UK NBN Gateway](http://data.nbn.org.uk/Documentation/Web_Services/) | [CRAN](http://cran.r-project.org/web/packages/rnbn/) |
 | Science | [Atlas of Living Australia](http://api.ala.org.au/) | [Github](https://github.com/AtlasOfLivingAustralia/ALA4R) |
 | Social | [Google+ API](https://developers.google.com/+/api/latest/activities/search) | [CRAN](http://cran.r-project.org/web/packages/plusser) |
+| Geolocation | [Geolocation API](http://ip-api.com/docs/home) | [Github](https://github.com/hrbrmstr/ipapi) |
