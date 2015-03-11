@@ -54,6 +54,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
+| Other | [Wikimedia/Wikipedia REST API](https://rest.wikimedia.org/en.wikipedia.org/v1/?doc) | No |
 | Other | [Family Search](https://familysearch.org/developers/docs/guides) | No |
 | Other | [App.net API](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki) | No |
 | API Protocol | [Microsoft OpenData API Protocol](http://www.odata.org/docs/) | No |
