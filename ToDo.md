@@ -10,7 +10,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Books | [Goodreads](https://www.goodreads.com/api) | No |
 | Books | [Project Gutenberg](http://www.gutenberg.org/wiki/Gutenberg:Information_About_Robot_Access_to_our_Pages) | No |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | [driver](https://github.com/Ironholds/driver) |
-| Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [gspreadr](https://github.com/jennybc/gspreadr) |
+| Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [googlesheets](https://github.com/jennybc/googlesheets) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
 | Google | [Cloud Print](https://developers.google.com/cloud-print/docs/appInterfaces) | No |
 | Government | [Dutch Parliamentary Data](http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal) | No |
