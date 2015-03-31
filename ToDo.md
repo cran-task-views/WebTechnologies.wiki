@@ -52,6 +52,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Panoramio](http://www.panoramio.com/api/data/api.html) | No |
 | Social | [Singly API](https://singly.com/) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
+| Storage | [Box.com](https://developers.box.com/get-started/) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
 | Other | [Wikimedia/Wikipedia REST API](https://rest.wikimedia.org/en.wikipedia.org/v1/?doc) | Being integrated into WikipediR |
