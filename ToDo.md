@@ -59,6 +59,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Other | [Wikimedia/Wikipedia REST API](https://rest.wikimedia.org/en.wikipedia.org/v1/?doc) | Being integrated into WikipediR |
 | Other | [Family Search](https://familysearch.org/developers/docs/guides) | No |
 | Other | [App.net API](https://github.com/appdotnet/api-spec/wiki/api-spec-wiki) | No |
+| Other | [tiny.cc URL shortener](http://tiny.cc/api-docs) | No |
 | API Protocol | [Microsoft OpenData API Protocol](http://www.odata.org/docs/) | No |
 | API Protocol | [SWORD Protocol](http://swordapp.github.io/SWORDv2-Profile/SWORDProfile.html) | No |
 
