@@ -54,6 +54,10 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Singly API](https://singly.com/) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | Storage | [Box.com](https://developers.box.com/get-started/) | [boxr](https://github.com/brendan-R/boxr) |
+| Surveys | [SurveyGizmo](http://apisurveygizmo.helpgizmo.com/help) | No |
+| Surveys | [Wufoo](http://www.wufoo.com/docs/api/v3/) | No |
+| Surveys | [FluidSurveys](http://docs.fluidsurveys.com/) | No |
+| Surveys | [LimeSurvey](http://manual.limesurvey.org/RemoteControl_2_API) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
 | E-commerce | [Ordrx.com](https://hackfood.ordr.in/docs) | No |
 | Other | [Wikimedia/Wikipedia REST API](https://rest.wikimedia.org/en.wikipedia.org/v1/?doc) | Being integrated into WikipediR |
