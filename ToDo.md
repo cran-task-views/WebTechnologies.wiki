@@ -9,6 +9,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Books | [LibraryThing](https://www.librarything.com/services/) | No |
 | Books | [Goodreads](https://www.goodreads.com/api) | No |
 | Books | [Project Gutenberg](http://www.gutenberg.org/wiki/Gutenberg:Information_About_Robot_Access_to_our_Pages) | No |
+| Development | [Travis CI](http://docs.travis-ci.com/api/#overview) | No |
 | Google | [Google Drive](https://developers.google.com/drive/web/) | [driver](https://github.com/Ironholds/driver) |
 | Google | [Google Spreadsheets](https://developers.google.com/google-apps/spreadsheets/) | [googlesheets](https://github.com/jennybc/googlesheets) |
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
