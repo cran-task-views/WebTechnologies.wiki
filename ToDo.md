@@ -50,7 +50,6 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Social | [Reddit](http://www.reddit.com/dev/api) | No |
 | Social | [Goodreads](https://www.goodreads.com/api) | No |
 | Social | [Uber](https://developer.uber.com/) | No |
-| Social | [bitly](http://dev.bitly.com/) | No |
 | Social | [Panoramio](http://www.panoramio.com/api/data/api.html) | No |
 | Social | [Singly API](https://singly.com/) | No |
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
@@ -72,6 +71,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
+| Social | [bitly](http://dev.bitly.com/) | [rbitly](https://github.com/dmpe/rbitly) |
 | Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
 | Health | [Open FDA](http://open.fda.gov/) | [openfda](https://github.com/ropenhealth/openfda) |
 | Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
