@@ -15,6 +15,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Google | [Google Calendar](https://developers.google.com/google-apps/calendar/) | No |
 | Google | [Cloud Print](https://developers.google.com/cloud-print/docs/appInterfaces) | No |
 | Government | [Dutch Parliamentary Data](http://kb.nl/banners-apis-en-meer/dataservices-apis/staten-generaal-digitaal) | No |
+| Government | [Statistics Netherlands data (CBS)](http://www.cbs.nl/nl-NL/menu/cijfers/statline/open-data/default.htm) | [cbsodataR](https://github.com/edwindj/cbsodataR) |
 | Government | [OECD](http://stats.oecd.org/OpenDataAPI/OData.html) | No |
 | Government | [U.S. Department of Labor](http://developer.dol.gov/) | No |
 | Government | [U.S. National Crime Victimization Survey Data](http://www.bjs.gov/developer/ncvs/developers.cfm) |  [Coming soon here](https://github.com/jakeruss/bjstor) |
