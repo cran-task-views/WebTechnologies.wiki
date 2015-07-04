@@ -72,7 +72,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
-| Social | [bitly](http://dev.bitly.com/) | [rbitly](https://github.com/dmpe/rbitly) |
+| Social | [bitly](http://dev.bitly.com/) | [RBitly](https://github.com/dmpe/rbitly) |
 | Government | [U.S. Energy Information Administration](http://www.eia.gov/beta/api/index.cfm) | [Github](https://github.com/krose/eia) |
 | Health | [Open FDA](http://open.fda.gov/) | [openfda](https://github.com/ropenhealth/openfda) |
 | Other | [Star Wars API](http://swapi.co/) | [Github](https://github.com/Ironholds/rwars) |
