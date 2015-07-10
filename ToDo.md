@@ -56,7 +56,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Sports | [xmlsoccer.com](http://www.xmlsoccer.com/) | No |
 | Storage | [Box.com](https://developers.box.com/get-started/) | [boxr](https://github.com/brendan-R/boxr) |
 | Surveys | [SurveyGizmo](http://apisurveygizmo.helpgizmo.com/help) | No |
-| Surveys | [Wufoo](http://www.wufoo.com/docs/api/v3/) | No |
+| Surveys | [Wufoo](http://www.wufoo.com/docs/api/v3/) | [WufooR](https://github.com/dmpe/WufooR) |
 | Surveys | [FluidSurveys](http://docs.fluidsurveys.com/) | No |
 | Surveys | [LimeSurvey](http://manual.limesurvey.org/RemoteControl_2_API) | No |
 | E-commerce | [Delivery.com](http://developers.delivery.com/overview/) | No |
