@@ -31,6 +31,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Health | [U.S. Health Indicators](http://healthindicators.gov/Developers/) | No |
 | Health | [NYU data catalog](http://datacatalog.med.nyu.edu/) | No |
 | Machine Learning | [TheySay Affect API](http://docs.theysay.apiary.io/) | [TheySay-provided code](https://github.com/theysay/affectr-r) |
+| Machine Learning | [Microsfot Project Oxford](https://www.projectoxford.ai/) | No |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
 | Publishing| [pdf-extract, from CrossRef](http://extracto.labs.crossref.org/) | No |
 | Publishing | [Nature Publishing Group metadata API](http://developers.nature.com/page) | On list to do in [rmetadata](https://github.com/ropensci/rmetadata/issues/5) |
