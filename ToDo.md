@@ -2,6 +2,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
+| Economics | [OECD RESTful queries](https://data.oecd.org/api/sdmx-json-documentation/) | No |
 | Web Analytics | [Alexa Web Information](http://docs.aws.amazon.com/AlexaWebInfoService/latest/) | No |
 | Crowdsourcing | [Crowdflower](http://success.crowdflower.com/customer/portal/articles/1288323) | No |
 | Crowdsourcing | [Gigwalk](http://gigwalk.com/developers) | No |
