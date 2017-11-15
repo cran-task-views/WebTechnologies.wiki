@@ -35,11 +35,10 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Machine Learning | [Microsfot Project Oxford](https://www.projectoxford.ai/) | No |
 | Media | [Slideshare](http://www.slideshare.net/developers) | No |
 | Publishing| [pdf-extract, from CrossRef](http://extracto.labs.crossref.org/) | No |
-| Publishing | [Nature Publishing Group metadata API](http://developers.nature.com/page) | On list to do in [rmetadata](https://github.com/ropensci/rmetadata/issues/5) |
 | Publishing | [Bibsoup API](http://bibserver.org/docs/get-records-out-of-bibserver/) | No |
 | Publishing | [Geekli.st API](http://hackers.geekli.st/) | No |
 | Publishing | [Databib](http://databib.org/index.php) | No |
-| Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | No (last I heard this was being killed) |
+| Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | [done: microdemic](https://github.com/ropenscilabs/microdemic) |
 | Publishing | [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html) | No |
 | Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
 | Publishing | [Europe PubMed Central](http://europepmc.org/) | No |
