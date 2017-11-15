@@ -41,7 +41,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | [done: microdemic](https://github.com/ropenscilabs/microdemic) |
 | Publishing | [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html) | No |
 | Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
-| Publishing | [Europe PubMed Central](http://europepmc.org/) | No |
+| Publishing | [Europe PubMed Central](http://europepmc.org/) | [done: europepmc](https://github.com/ropensci/europepmc) |
 | Science | [ZooBank API](http://zoobank.org/Api) | No |
 | Science | MarLIN [BIOTIC traits database](http://www.marlin.ac.uk/biotic/) & [Seabed Indicator Species Database](http://www.marlin.ac.uk/indicatorspp/Indicator_search.php) | No |
 | Science/Government | [NASA](https://data.nasa.gov/developer) | No |
