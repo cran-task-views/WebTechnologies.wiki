@@ -37,7 +37,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Publishing| [pdf-extract, from CrossRef](http://extracto.labs.crossref.org/) | No |
 | Publishing | [Bibsoup API](http://bibserver.org/docs/get-records-out-of-bibserver/) | No |
 | Publishing | [Geekli.st API](http://hackers.geekli.st/) | No |
-| Publishing | [Databib](http://databib.org/index.php) | No |
+| Publishing | [Databib](http://databib.org/index.php) | **Link 404s** |
 | Publishing | [Microsoft Academic Research API](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf) | [done: microdemic](https://github.com/ropenscilabs/microdemic) |
 | Publishing | [Sherpa API for looking up publisher copyright policies & self-archiving](http://www.sherpa.ac.uk/romeo/api.html) | No |
 | Publishing | [Worldcat API, look up similar ISSN's, maybe useful?](http://xissn.worldcat.org/xissnadmin/doc/api.htm) | No |
