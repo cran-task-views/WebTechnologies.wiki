@@ -69,6 +69,7 @@ This page contains a to-do list of web APIs, services, and data sources that hav
 | Other | [Philips Hue API](http://www.developers.meethue.com/) | No |
 | API Protocol | [Microsoft OpenData API Protocol](http://www.odata.org/docs/) | No |
 | API Protocol | [SWORD Protocol](http://swordapp.github.io/SWORDv2-Profile/SWORDProfile.html) | No |
+| API Protocol | [OpenTracing](http://opentracing.io/) | No |
 
 # Developed/Added to Task View #
 
