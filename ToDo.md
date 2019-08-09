@@ -1,4 +1,4 @@
-This page contains a to-do list of web APIs, services, and data sources that have not yet been wrangled into R packages or drafts under development that are not yet ready for inclusion in the Task View.
+This page contains a to-do list of web APIs, services, and data sources that have not yet been wrangled into R packages or drafts under development that are not yet ready for inclusion in the Task [View](https://www.computerkeyboard.net/).
 
 | Category | Service (Link to Docs) | Package Under Development? |
 | -------- | ---------------------- | -------------------------- |
